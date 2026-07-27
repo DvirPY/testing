@@ -26,3 +26,6 @@ class FileManager:
     def is_file_empty(self, filename):
         with open(filename, "r") as file:
             return file.read() == ""
+
+    def say_hello(self):
+        print("hello")
